@@ -124,6 +124,7 @@ Pro、Max、Enterprise方案:「Plugins > Add custom > Add MCP connector」,貼�
 | [`gemini-extension.json`](gemini-extension.json) | Gemini CLI擴充功能 |
 | [`server.json`](server.json) | 官方MCP Registry登記(`tw.icery.pochi/pochi`) |
 | [`llms-install.md`](llms-install.md) | Cline和其他會自己安裝伺服器的AI |
+| [`lhm.plugin.json`](lhm.plugin.json) | LobeHub市集 |
 | [`assets/`](assets) | Logo(SVG,以及400×400 PNG) |
 
 ## 說明與政策

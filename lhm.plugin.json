@@ -1,0 +1,12 @@
+{
+  "identifier": "icery-pochi-mcp",
+  "name": "Pochi",
+  "version": "0.1.1",
+  "description": "Pochi is a social media tool for creators and small brands. Connect it to your AI to draft, schedule and publish posts to Instagram, Threads, Facebook and YouTube (TikTok as drafts), write captions in your style, and read post insights and auto-reply stats. Publishing and deleting wait for your confirmation on a Pochi page, unless you turn on AI pre-authorization yourself.",
+  "author": "Chuang Chuang Studio",
+  "authorUrl": "https://pochi.icery.tw/company",
+  "homepage": "https://pochi.icery.tw/guides/ai",
+  "icon": "https://pochi.icery.tw/pwa-512.png",
+  "cloudEndpoint": "https://pochi.icery.tw/mcp",
+  "tags": ["social-media", "scheduling", "instagram", "threads", "facebook", "youtube", "tiktok", "marketing", "analytics"]
+}

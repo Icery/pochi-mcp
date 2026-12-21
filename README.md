@@ -124,6 +124,7 @@ On Pro, Max or Enterprise: **Plugins > Add custom > Add MCP connector**, paste t
 | [`gemini-extension.json`](gemini-extension.json) | Gemini CLI extension |
 | [`server.json`](server.json) | Official MCP Registry entry (`tw.icery.pochi/pochi`) |
 | [`llms-install.md`](llms-install.md) | Cline and other agents that install servers themselves |
+| [`lhm.plugin.json`](lhm.plugin.json) | LobeHub marketplace |
 | [`assets/`](assets) | Logo (SVG, and PNG 400×400) |
 
 ## Support and policies
