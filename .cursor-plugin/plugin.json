@@ -1,0 +1,13 @@
+{
+  "name": "pochi",
+  "version": "0.1.1",
+  "description": "Schedule and publish posts to Instagram, Threads, Facebook and YouTube from your AI, and read post insights. Connects to Pochi's remote MCP server with OAuth.",
+  "author": {
+    "name": "Chuang Chuang Studio"
+  },
+  "homepage": "https://pochi.icery.tw/guides/ai",
+  "repository": "https://github.com/Icery/pochi-mcp",
+  "license": "MIT",
+  "keywords": ["social-media", "scheduling", "instagram", "threads", "facebook", "youtube", "tiktok", "marketing", "analytics"],
+  "logo": "assets/logo.svg"
+}

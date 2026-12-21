@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "tw.icery.pochi/pochi",
+  "title": "Pochi",
+  "description": "Schedule posts to IG, Threads, Facebook, YouTube, TikTok; see insights. 社群排程發文、看成效",
+  "version": "0.1.1",
+  "websiteUrl": "https://pochi.icery.tw/guides/ai",
+  "icons": [
+    { "src": "https://pochi.icery.tw/pwa-512.png", "mimeType": "image/png", "sizes": ["512x512"] },
+    { "src": "https://pochi.icery.tw/pochi-mark.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://pochi.icery.tw/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "descriptions": {
+        "en": "Pochi lets your AI assistant work with your Pochi account: draft, schedule and publish posts to Instagram, Threads, Facebook and YouTube (TikTok: drafts only), check a post before it goes out, upload or import media, write captions in your own style, and read post insights, analytics and auto-reply performance. Anything that publishes, deletes or changes something public needs your confirmation on a Pochi page first, unless you turn on AI pre-authorization for scheduling in Pochi settings yourself. Sign in with your Pochi account (OAuth); a Starter or Pro plan is required.",
+        "zh-TW": "讓AI助理操作你的Pochi帳號：幫你寫好、排程或發布Instagram、Threads、Facebook、YouTube貼文(TikTok只能存草稿)，發文前先檢查、上傳或匯入媒體、用你的風格寫文案，查貼文成效、成效總覽和自動回覆成效。會發文、刪除或改動公開內容的動作，都要你先在Pochi頁面上確認(除非你自己在Pochi設定裡開了AI預先授權排程)。用Pochi帳號登入(OAuth)，需要Starter或Pro方案。"
+      },
+      "privacyPolicyUrl": "https://pochi.icery.tw/privacy",
+      "termsOfServiceUrl": "https://pochi.icery.tw/terms"
+    }
+  }
+}
