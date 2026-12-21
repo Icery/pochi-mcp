@@ -1,7 +1,7 @@
 {
   "name": "pochi",
   "version": "0.1.1",
-  "description": "Schedule and publish posts to Instagram, Threads, Facebook and YouTube, and read post insights, through Pochi's remote MCP server.",
+  "description": "Schedule and publish posts to Instagram, Threads, Facebook, YouTube and TikTok (TikTok as drafts), and read post insights, through Pochi's remote MCP server.",
   "mcpServers": {
     "pochi": {
       "httpUrl": "https://pochi.icery.tw/mcp"

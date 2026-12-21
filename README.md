@@ -4,7 +4,7 @@
 
 English | [繁體中文](README.zh-TW.md)
 
-Schedule and publish posts to Instagram, Threads, Facebook and YouTube from your AI, and see how they perform.
+Schedule and publish posts to Instagram, Threads, Facebook, YouTube and TikTok (TikTok as drafts) from your AI, and see how they perform.
 
 [Pochi](https://pochi.icery.tw) is a social media tool for creators and small brands. Its remote MCP server lets Claude, ChatGPT and other MCP clients work with your Pochi account in conversation.
 

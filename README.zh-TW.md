@@ -4,7 +4,7 @@
 
 [English](README.md) | 繁體中文
 
-在AI對話裡排程、發布Instagram、Threads、Facebook、YouTube貼文，查看貼文成效。
+在AI對話裡排程、發布Instagram、Threads、Facebook、YouTube與TikTok貼文(TikTok存成草稿)，查看貼文成效。
 
 [Pochi](https://pochi.icery.tw)是給創作者和小品牌的社群工具。透過Pochi的遠端MCP伺服器，Claude、ChatGPT和其他支援MCP的AI可以直接在對話裡操作你的Pochi帳號。
 
