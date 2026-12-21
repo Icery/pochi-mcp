@@ -6,7 +6,7 @@
     "name": "Chuang Chuang Studio"
   },
   "homepage": "https://pochi.icery.tw/guides/ai",
-  "repository": "https://github.com/Icery/pochi-mcp",
+  "repository": "https://github.com/pochi-tw/pochi-mcp",
   "license": "MIT",
   "keywords": ["social-media", "scheduling", "instagram", "threads", "facebook", "youtube", "tiktok", "marketing", "analytics"],
   "logo": "assets/logo.svg"

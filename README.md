@@ -104,7 +104,7 @@ Then run `agy`, type `/mcp`, pick **pochi** and choose **Authenticate**.
 ### Gemini CLI
 
 ```bash
-gemini extensions install https://github.com/Icery/pochi-mcp
+gemini extensions install https://github.com/pochi-tw/pochi-mcp
 ```
 
 ### Cline
@@ -134,7 +134,7 @@ On Pro, Max or Enterprise: **Plugins > Add custom > Add MCP connector**, paste t
 - Terms of service: https://pochi.icery.tw/terms
 - Operator and contact: https://pochi.icery.tw/company
 
-Report problems with these settings in [Issues](https://github.com/Icery/pochi-mcp/issues).
+Report problems with these settings in [Issues](https://github.com/pochi-tw/pochi-mcp/issues).
 
 ## License and trademarks
 

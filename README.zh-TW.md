@@ -104,7 +104,7 @@ agy mcp add pochi https://pochi.icery.tw/mcp
 ### Gemini CLI
 
 ```bash
-gemini extensions install https://github.com/Icery/pochi-mcp
+gemini extensions install https://github.com/pochi-tw/pochi-mcp
 ```
 
 ### Cline
@@ -134,7 +134,7 @@ Pro、Max、Enterprise方案:「Plugins > Add custom > Add MCP connector」,貼�
 - 服務條款:https://pochi.icery.tw/terms
 - 營運者與聯絡方式:https://pochi.icery.tw/company
 
-設定有問題請開[Issue](https://github.com/Icery/pochi-mcp/issues)。
+設定有問題請開[Issue](https://github.com/pochi-tw/pochi-mcp/issues)。
 
 ## 授權與商標
 
